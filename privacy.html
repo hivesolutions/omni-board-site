@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Omni Board Privacy Policy</title>
+    <meta name="description" content="How Omni Board handles your data: what it sends to your Omni server and to the pairing service of the Apple TV, and what it keeps on your devices.">
+    <meta name="theme-color" content="#18211D">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="./"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22.4" fill="#18211D"/><g transform="translate(0 -2.3)"><path d="M40.62 27.34 L54.69 23.44 L32.03 23.44 L32.03 67.19 L40.62 67.19 Z" fill="#4FB39F"/><path fill-rule="evenodd" d="M40.62 27.34 L54.69 23.44 L32.03 23.44 L32.03 67.19 L40.62 67.19 Z M75.00 73.44 L46.09 88.28 L40.62 88.28 L40.62 73.44 L25.00 73.44 L25.00 16.41 L75.00 16.41 Z" fill="#EEF1EC"/></g></svg>Omni Board</a>
+        <nav class="site-nav" aria-label="Main"><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <article class="doc">
+        <h1>Privacy policy</h1>
+        <p class="lede">Omni Board shows the sales figures of an Omni ERP server. It does not track you, show ads or share your data.</p>
+        <p class="updated">Last updated 30 November 2026</p>
+
+        <h2>Who we are</h2>
+        <p>The Omni Board app is published by Hive Solutions Lda., Portugal (<a href="https://hive.pt">hive.pt</a>). For any question about this policy or your data, email <a href="mailto:development@hive.pt">development@hive.pt</a>.</p>
+
+        <h2>What the app does not collect</h2>
+        <p>The app has no analytics, advertising, crash reporting or tracking of any kind. It does not access your location, contacts, photos, camera or microphone. Scanning the code of the Apple TV is done by the Camera app of your iPhone, not by Omni Board.</p>
+
+        <h2>Signing in with a password</h2>
+        <p>When you sign in, the username and password you enter are sent over an encrypted connection to the Omni server you choose, to check them. The app does not store your password. It keeps your username, the address of the server and the session the server returns in the storage of the app on your device, so you stay signed in, and removes the session when you sign out.</p>
+
+        <h2>Signing in the Apple TV with a code</h2>
+        <p>The code shown on the TV comes from the pairing service of Omni Board (omni-dashboard.bemisc.com), run by Hive Solutions. When you approve the code, you sign in to your Omni server on your phone, and your Omni server gives the pairing service an access token limited to reading the stores and their sales statistics. The pairing service keeps:</p>
+        <ul>
+          <li>that access token, your username and the address of your Omni server;</li>
+          <li>the name of the TV, when it was approved and last used, and a hash of the token of the TV (never the token itself);</li>
+          <li>a history of the approvals, revocations and sign ins of your TVs, with the time and the IP address they came from, which you can see at <a href="https://omni-dashboard.bemisc.com/devices">omni-dashboard.bemisc.com/devices</a>.</li>
+        </ul>
+        <p>Codes that are never approved are deleted a day after they expire. The TV keeps its token in the Keychain. Signing out on the TV, or revoking it on the devices page, revokes its token.</p>
+
+        <h2>Sales figures</h2>
+        <p>The stores and their sales figures come from your Omni server, and are shown on screen. On the Apple TV, the app saves an image of each store's banner for the Top Shelf, with today's figures, in its storage on the TV. The banners expire at the end of the day, and you can turn their figures off in Settings.</p>
+
+        <h2>Notifications</h2>
+        <p>On the iPhone and iPad, the app asks for permission to send you notifications. If you allow it, the notification token of your device is sent to your Omni server, which registers it with the notification service of Hive Solutions to deliver your notifications through the Apple Push Notification service. If you don't allow it, nothing is sent.</p>
+
+        <h2>Your Omni server</h2>
+        <p>Your account and your company's sales data live on your Omni server, run by your company or by Hive Solutions on its behalf. Your account is created and managed by the administrator of that server. Like most web services, the server and the pairing service may record requests in their logs, such as the time and the IP address they came from, to keep the service secure and working.</p>
+
+        <h2>Sharing</h2>
+        <p>We do not sell or share your data with third parties, and we do not use it for advertising. Apple delivers the notifications, as described above.</p>
+
+        <h2>Your rights</h2>
+        <p>You can ask for access to, correction of or deletion of your data at any time. Contact the administrator of your Omni server or email <a href="mailto:development@hive.pt">development@hive.pt</a>. You also have the right to complain to your data protection authority, which in Portugal is the Comiss&atilde;o Nacional de Prote&ccedil;&atilde;o de Dados (CNPD).</p>
+
+        <h2>Children</h2>
+        <p>Omni Board is meant for people who run or manage stores and is not directed at children.</p>
+
+        <h2>This website</h2>
+        <p>This website does not use cookies, analytics or third-party resources. Its fonts are served from the site itself.</p>
+
+        <h2>Changes</h2>
+        <p>If this policy changes, we will update it on this page and change the date at the top.</p>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>&copy; 2026 <a href="https://hive.pt">Hive Solutions</a></span>
+        <nav aria-label="Footer">
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="https://github.com/hivesolutions/omni-dashboard">Source code</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
